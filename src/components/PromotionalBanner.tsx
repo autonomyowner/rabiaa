@@ -24,9 +24,9 @@ export const PromotionalBanner = (): JSX.Element => {
     <div
       onClick={handleBannerClick}
       onKeyDown={handleKeyDown}
-      className="fixed top-0 left-0 right-0 z-[60] w-full text-white py-3 px-4 text-sm font-semibold block overflow-hidden cursor-pointer touch-manipulation active:opacity-90 transition-opacity"
+      className="fixed top-0 left-0 right-0 z-[60] w-full text-pink-900 py-3 px-4 text-sm font-semibold block overflow-hidden cursor-pointer touch-manipulation active:opacity-90 transition-opacity"
       style={{
-        background: 'linear-gradient(to right, #2E8B57 0%, #9AFE2E 50%, #2E8B57 100%)',
+        background: 'linear-gradient(to right, #F9A8D4 0%, #FCE7F3 50%, #F9A8D4 100%)',
         minHeight: '44px', // Touch-friendly minimum height
       }}
       aria-label="Promotional banner: livraision 58 willaya"

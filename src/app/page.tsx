@@ -11,7 +11,7 @@ export default function HomePage(): JSX.Element {
   const [sortOption, setSortOption] = useState<SortOption>('best-sellers')
   const [filters, setFilters] = useState<FilterState>({
     availability: 'all',
-    brands: ['Brahim Perfum'],
+    brands: ['Princesse Rabiaa'],
     priceRange: { min: 0, max: 100000 },
     productTypes: [],
     needs: [],
@@ -91,12 +91,12 @@ export default function HomePage(): JSX.Element {
   }, [])
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-kitchen-lux-dark-green-50 to-kitchen-lux-dark-green-100 px-4 py-24 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-gradient-to-br from-pink-50 to-pink-100 px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="text-center mb-12">
-          <h1 className="mt-4 text-4xl font-elegant font-semibold text-kitchen-lux-dark-green-800 sm:text-5xl">
-            Parfums Femme - Collection Brahim Perfum
+          <h1 className="mt-4 text-4xl font-elegant font-semibold text-pink-800 sm:text-5xl">
+            Chaussures Femmes - Collection Princesse Rabiaa
           </h1>
         </div>
 
@@ -125,7 +125,7 @@ export default function HomePage(): JSX.Element {
               <ProductGrid products={sortedProducts} displayMode={displayMode} />
             ) : (
               <div className="text-center py-12">
-                <p className="text-kitchen-lux-dark-green-700">
+                <p className="text-pink-700">
                   Aucun produit ne correspond à vos critères de recherche.
                 </p>
               </div>

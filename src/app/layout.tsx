@@ -25,14 +25,14 @@ const greatVibes = Great_Vibes({
 })
 
 export const metadata: Metadata = {
-  title: 'Brahim Perfum - Parfums de luxe et fragrances authentiques a Bouzareah',
+  title: 'Princesse Rabiaa - Boutique de chaussures et accessoires pour femmes',
   description:
-    'Decouvrez notre collection exclusive de parfums de luxe et fragrances authentiques a Bouzareah. Parfums originaux, eaux de parfum haut de gamme et fragrances rares.',
+    'Decouvrez notre collection exclusive de chaussures et accessoires pour femmes. Chaussures elegantes, sandales, talons et accessoires de mode feminins.',
   keywords:
-    'parfum, parfums de luxe, fragrances authentiques, eau de parfum, parfum original, Bouzareah, parfumerie, fragrances rares, parfums importes',
-  authors: [{ name: 'Brahim Perfum' }],
-  creator: 'Brahim Perfum',
-  publisher: 'Brahim Perfum',
+    'chaussures femmes, sandales femmes, talons femmes, accessoires femmes, boutique femmes, mode feminine, chaussures elegantes',
+  authors: [{ name: 'Princesse Rabiaa' }],
+  creator: 'Princesse Rabiaa',
+  publisher: 'Princesse Rabiaa',
   icons: {
     icon: '/picturs/logo2.jpg',
     shortcut: '/picturs/logo2.jpg',
@@ -43,22 +43,22 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://brahim-perfum.com'),
+  metadataBase: new URL('https://princesse-rabiaa.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Brahim Perfum - Parfums de luxe et fragrances authentiques a Bouzareah',
+    title: 'Princesse Rabiaa - Boutique de chaussures et accessoires pour femmes',
     description:
-      'Decouvrez notre collection exclusive de parfums de luxe et fragrances authentiques a Bouzareah. Parfums originaux, eaux de parfum haut de gamme et fragrances rares.',
-    url: 'https://brahim-perfum.com',
-    siteName: 'Brahim Perfum',
+      'Decouvrez notre collection exclusive de chaussures et accessoires pour femmes. Chaussures elegantes, sandales, talons et accessoires de mode feminins.',
+    url: 'https://princesse-rabiaa.com',
+    siteName: 'Princesse Rabiaa',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Brahim Perfum - Parfums de luxe et fragrances authentiques a Bouzareah',
+        alt: 'Princesse Rabiaa - Boutique de chaussures et accessoires pour femmes',
       },
     ],
     locale: 'fr_DZ',
@@ -66,9 +66,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brahim Perfum - Parfums de luxe et fragrances authentiques a Bouzareah',
+    title: 'Princesse Rabiaa - Boutique de chaussures et accessoires pour femmes',
     description:
-      'Decouvrez notre collection exclusive de parfums de luxe et fragrances authentiques a Bouzareah. Parfums originaux, eaux de parfum haut de gamme et fragrances rares.',
+      'Decouvrez notre collection exclusive de chaussures et accessoires pour femmes. Chaussures elegantes, sandales, talons et accessoires de mode feminins.',
     images: ['/og-image.jpg'],
   },
   robots: {
@@ -101,9 +101,9 @@ export default function RootLayout({
         <Navbar />
         <main className="pt-28 md:pt-32 pb-20">{children}</main>
         <footer 
-          className="backdrop-blur-md border-t border-green-600/20 text-white py-4"
+          className="backdrop-blur-md border-t border-pink-600/20 text-pink-900 py-4"
           style={{
-            background: 'linear-gradient(to right, #2E8B57 0%, #9AFE2E 50%, #2E8B57 100%)'
+            background: 'linear-gradient(to right, #F9A8D4 0%, #FCE7F3 50%, #F9A8D4 100%)'
           }}
         >
           <div className="container mx-auto px-4 text-center">
@@ -113,7 +113,7 @@ export default function RootLayout({
                 href="https://www.sitedz.store"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white hover:text-white/80 transition-colors underline"
+                className="text-pink-900 hover:text-pink-800 transition-colors underline"
               >
                 www.sitedz.store
               </a>
